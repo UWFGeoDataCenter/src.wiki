@@ -1,5 +1,5 @@
 ## Data Synchronization Project
-Welcome to the wiki for the Data Synchronization project! Feel free to navigate through the wiki to help answer any and all questions you may have concerning the included script, configuration file, and documentation.
+Welcome to the wiki for the Data Synchronization project! Feel free to navigate through the wiki to help answer any and all questions you may have concerning the included script, configuration file, and [documentation](https://github.com/UWFGeoDataCenter/src/blob/master/Documentation/DataSynchronization_Instructions.pdf).
 #### What is the goal of the Data Synchronization Project?
 The intent of the project is to provide the user with the ability to synchronize data tables between an MS SQL Server database and an ArcGIS Online feature layer while maintaining end-user security via a configuration file.
 #### Why is this project important?

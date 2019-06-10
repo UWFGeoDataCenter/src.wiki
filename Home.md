@@ -13,4 +13,5 @@ That is where this project comes in.
 #### Background information
 The idea for this project was brought to the University of West Florida's GeoData Center (UWF GDC) by the IT department and GIS department of the Santa Rosa County Board of County Commissioners (SRC BOCC). The UWF GDC accepted this project and enlisted the assistance of graduate student Jeremy Mullins. Using the project as the subject of his thesis, along with the guidance of his mentor and fellow GDC staff member Derek Morgan, Ph.D., the team put together the script, configuration file, and instructional documents from April to June of 2019.
 
+Feel free to explore more about the UWF GDC [here](https://uwf.edu/centers/geodata-center/). 
 ![alt text](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTG4INq_2gMASb63GXVMGCrLXfWJYxsCco4G2DpoyUGSQvsLdjkg "UWF GeoData Center")

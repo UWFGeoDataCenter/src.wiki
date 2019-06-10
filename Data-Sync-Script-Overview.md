@@ -1,1 +1,0 @@
-![SRC Data Sync Script flowchart](https://drive.google.com/file/d/1M3V8hFvt05fL0QLRAYUEFNwn6jWq9W7C/view?usp=sharing)

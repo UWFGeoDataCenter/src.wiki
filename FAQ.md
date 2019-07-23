@@ -6,3 +6,5 @@ The first CSV (CSV1) is the one downloaded (exported) by the .export() method ea
 This will contain all the current records associated with the AGOL feature layer. CSV1 will then be read as a _pandas_ DataFrame and given the variable _**df**_.
 
 CSV1 (as _df_ ) will then be imported into the 
+
+************* IN PROGRESS **************

@@ -3,7 +3,7 @@ There are multiple tables from multiple sources being compared within this scrip
 
 The first CSV (CSV1) is the one downloaded (exported) by the .export() method early in the script. CSV1 is assigned to the _**output_file**_ variable.
 
-![](https://photos.google.com/share/AF1QipP4Seyp4ekAEsEt749C0DRTClQOSqtczTVGLnbKaUWzll-RimRplhwGrKvvmD6q6w?key=a3JFcjh0eW50b19wT0hjNF9sQ1BMYWNEdHphMXl3)
+![](https://photos.app.goo.gl/esdB5cfts98JfJ429)
 
 This will contain all the current records associated with the AGOL feature layer. CSV1 will then be read as a _pandas_ DataFrame and given the variable _**df**_.
 
